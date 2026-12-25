@@ -5,6 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@android:color/white"
+    android:fitsSystemWindows="true"
     android:orientation="vertical">
 
     <ImageView
@@ -43,11 +44,14 @@
             android:hint="@string/enter_name"
             android:importantForAutofill="no"
             android:inputType="textPersonName"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
             android:textAppearance="?android:attr/textAppearanceLarge" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:includeFontPadding="false"
             android:text="@string/avatar_colour"
             android:textAppearance="?attr/textAppearanceHeadlineSmall"
             android:textColor="@color/purple" />
